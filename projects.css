@@ -1,0 +1,386 @@
+/* بسم الله الرحمن الرحيم */
+
+:root {
+    /* الخلفية الأساسية */
+    --color-bg: #000000;
+    /* أسود نقي */
+
+    /* الأحمر الرئيسي (غامق - فخم) */
+    --color-red-dark: #8B0000;
+    /* Crimson - مثالي للهيدر أو العناوين الرئيسية */
+
+    /* أحمر داكن جدًا (لتفاصيل دقيقة أو ظلال) */
+    --color-red-deep: #660000;
+
+    /* أحمر قياسي غني */
+    --color-red-base: #C62828;
+
+    /* أحمر فاتح (للأزرار أو العناصر التفاعلية) */
+    --color-red-medium: #D32F2F;
+
+    /* أحمر ناعم (للخلفيات الثانوية أو التمييز الخفيف) */
+    --color-red-light: #E53935;
+
+    /* أحمر فاتح جدًا (للتأكيد أو التنبيهات الناعمة) */
+    --color-red-pale: #F44336;
+
+    /* لون رمادي فاتح نقي (للنصوص الثانوية أو العناصر غير النشطة) */
+    --color-text-secondary: #E0E0E0;
+
+    /* رمادي فاتح مع لمسة حمراء خفيفة (للتحويم أو التفاعل) */
+    --color-accent-light: #FF7979;
+
+    /* رمادي داكن (للظلال أو الخلفيات شبه شفافة) */
+    --color-gray-dark: #1A1A1A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--color-bg);
+    font-family: "Montserrat", sans-serif;
+}
+
+/* nav-bar */
+.nav-bar-section {
+    background-color: var(--color-red-deep);
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    height: 460px;
+    margin: 10px 10px 10px 10px;
+    padding: 10px 10px 10px 10px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px var(--color-red-dark);
+    position: fixed;
+    top: 0;
+}
+
+.mohabnahs-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+}
+
+.mohabnahs-title {
+    color: white;
+    font-weight: 900;
+    cursor: pointer;
+    transition: 200ms;
+}
+
+.mohabnahs-title:hover {
+    color: var(--color-red-base);
+}
+
+.mohabnahs-img img {
+    width: auto;
+    height: 80px;
+    cursor: pointer;
+    padding: 0;
+    border-radius: 50%;
+    margin: 0 0 0 10px;
+}
+
+.list-section {
+    margin: 10px 2.5px 10px 2.5px;
+    padding: 5px 0 5px 0;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px var(--color-red-deep);
+    background-color: var(--color-bg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    gap: 50px;
+}
+
+.mohabnahs-lists {
+    text-decoration: none;
+    color: var(--color-accent-light);
+    background-color: var(--color-gray-dark);
+    padding: 8px 5px 8px 5px;
+    margin: 5px 0 5px 0;
+    width: auto;
+    border-radius: 10px;
+    transition: 200ms;
+    font-size: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    position: relative;
+}
+
+.mohabnahs-lists::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    display: none;
+    height: 2.3px;
+    background-color: var(--color-red-pale);
+    border-radius: 150px;
+    transition: width 0.5ms ease;
+}
+
+.mohabnahs-lists:hover::after {
+    display: flex;
+}
+
+.mohabnahs-lists:hover {
+
+    background-color: var(--color-bg);
+    color: var(--color-text-secondary);
+    font-weight: 900;
+}
+
+
+/* content-section */
+
+.content-section {
+    margin-right: 200px;
+    display: flex;
+    flex-direction: column;
+    transition: 200ms;
+    align-items: end;
+}
+
+.rows {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    transition: 200ms;
+}
+
+.content-boxs {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: row;
+    background-color: gray;
+    width: 200px;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border-radius: 20px;
+    overflow: hidden;
+    padding: 10px;
+    cursor: default;
+    transition: 200ms;
+    margin: 30px;
+}
+
+.box1:hover+.img1 {
+    display: flex;
+}
+
+.box2:hover+.img2 {
+    display: flex;
+}
+
+
+.box3:hover+.img3 {
+    display: flex;
+}
+
+
+.box4:hover+.img4 {
+    display: flex;
+}
+
+
+.box5:hover+.img5 {
+    display: flex;
+}
+
+
+.box6:hover+.img6 {
+    display: flex;
+}
+
+
+.box7:hover+.img7 {
+    display: flex;
+}
+
+
+.box8:hover+.img8 {
+    display: flex;
+}
+
+
+.box9:hover+.img9 {
+    display: flex;
+}
+
+
+.box10:hover+.img10 {
+    display: flex;
+}
+
+
+.box11:hover+.img11 {
+    display: flex;
+}
+
+
+.box12:hover+.img12 {
+    display: flex;
+}
+
+
+.box13:hover+.img13 {
+    display: flex;
+}
+
+
+.box14:hover+.img14 {
+    display: flex;
+}
+
+
+.box15:hover+.img15 {
+    display: flex;
+}
+
+
+.box16:hover+.img16 {
+    display: flex;
+}
+
+
+.content-section img {
+    width: 100px;
+    height: auto;
+    transition: 200ms;
+}
+
+.bcg-img {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-0%, -10%);
+    scale: 7;
+    border-radius: 2px;
+    display: none;
+    transition: 200ms;
+}
+
+
+
+
+/* footer */
+
+footer {
+    transition: 200ms;
+    height: 30px;
+    margin-top: auto;
+    background-color: var(--color-gray-dark);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 0px 5px 10px;
+    color: var(--color-text-secondary);
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 5;
+}
+
+.social {
+    padding: 0%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+.email-content {
+    display: flex;
+    flex-direction: row;
+    scale: 0.8;
+}
+
+.email {
+    color: var(--color-red-pale);
+    font-weight: 900;
+    margin-right: 8px;
+}
+
+.my-email {
+    color: var(--color-bg);
+    cursor: pointer;
+    width: fit-content;
+    transition: 200ms;
+}
+
+.my-email:hover {
+    color: var(--color-accent-light);
+}
+
+.copyright {
+    display: flex;
+    align-items: center;
+    color: var(--color-bg);
+}
+
+.copy {
+    width: max-content;
+}
+
+.insta-content {
+    display: flex;
+    flex-direction: row;
+    scale: 0.8;
+}
+
+.insta {
+    font-weight: 900;
+    color: var(--color-red-pale);
+}
+
+.insta::before {
+    content: '';
+    display: inline-block;
+    width: 8px;
+}
+
+.my-insta {
+    color: var(--color-bg);
+    cursor: pointer;
+    width: fit-content;
+    transition: 200ms;
+}
+
+.my-insta:hover {
+    color: var(--color-accent-light);
+}
+
+a {
+    text-decoration: none;
+}
+
+.coded {
+    color: var(--color-red-pale);
+    font-weight: 900;
+}
+
+.coded-name {
+    color: var(--color-bg);
+    transition: 200ms;
+    cursor: default;
+}
+
+.coded-name:hover {
+    color: var(--color-red-pale);
+}
+
+.copy-img {
+    width: 25px;
+    height: auto;
+    border-radius: 50%;
+}
